@@ -1,6 +1,6 @@
 cask "peel" do
-  version "1.5.0"
-  sha256 "4240a1122a6e76fc4308156d35e2f784e80cde59546f90a7a8d3059276036b93"
+  version "1.5.1"
+  sha256 "4c2468a466816962388ecdd04897b7b4a1299941fa9dcfe742d81b8e3522f433"
 
   url "https://github.com/SnackStudio/peel-releases/releases/download/v#{version}/Peel-#{version}.pkg"
   name "Peel"
