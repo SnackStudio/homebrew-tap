@@ -12,15 +12,15 @@
 # .sha256 files produced by .github/workflows/release.yml (see docs/rind-install.md). After
 # filling, this file lives in the tap as Formula/rind.rb. `ruby -c` is valid on the template as is.
 #
-#   1.5.0            e.g. 1.3.2
+#   1.5.1            e.g. 1.3.2
 #   SnackStudio/peel-releases      SnackStudio/peel-releases
-#   9c9ab86aa970c69f371e3acf589e91767b81b19d7c4bace562aa7761c04c046c       sha256 of rind-1.5.0-universal-apple-darwin.tar.gz
-#   60d04105b9aa3192f4a17cae1dcdf33b54fb0e59332f4049dd1283033e376cfe   sha256 of rind-1.5.0-x86_64-unknown-linux-gnu.tar.gz
-#   1ee15b1dedcc1d0624447c62338adc70d6b64cf07b36e4b5a9792822a3f95181   sha256 of rind-1.5.0-aarch64-unknown-linux-gnu.tar.gz
+#   a9ea000e7a0244c2feb507a45c893c9c52b631471990f46de2dff33d047d5383       sha256 of rind-1.5.1-universal-apple-darwin.tar.gz
+#   01a6013719fb74285b5225f697119a2608c189da4fa8572baea91a2f38d22a58   sha256 of rind-1.5.1-x86_64-unknown-linux-gnu.tar.gz
+#   5be021289b52743d70432f64cbb323b342b1f94accd73e5c94374e948685d5e9   sha256 of rind-1.5.1-aarch64-unknown-linux-gnu.tar.gz
 class Rind < Formula
   desc "Peel's archive engine: the peel command-line tool and libpeel"
   homepage "https://filesunwrapped.com/developers"
-  version "1.5.0"
+  version "1.5.1"
   license :cannot_represent
 
   # Release tags on the public releases repo are rind-v<version>; the app uses v<version>.
@@ -29,17 +29,17 @@ class Rind < Formula
   on_macos do
     # One universal (arm64 + x86_64) tarball.
     url "#{base}/rind-#{version}-universal-apple-darwin.tar.gz"
-    sha256 "9c9ab86aa970c69f371e3acf589e91767b81b19d7c4bace562aa7761c04c046c"
+    sha256 "a9ea000e7a0244c2feb507a45c893c9c52b631471990f46de2dff33d047d5383"
   end
 
   on_linux do
     on_intel do
       url "#{base}/rind-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "60d04105b9aa3192f4a17cae1dcdf33b54fb0e59332f4049dd1283033e376cfe"
+      sha256 "01a6013719fb74285b5225f697119a2608c189da4fa8572baea91a2f38d22a58"
     end
     on_arm do
       url "#{base}/rind-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1ee15b1dedcc1d0624447c62338adc70d6b64cf07b36e4b5a9792822a3f95181"
+      sha256 "5be021289b52743d70432f64cbb323b342b1f94accd73e5c94374e948685d5e9"
     end
   end
 
