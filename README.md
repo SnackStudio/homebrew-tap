@@ -1,6 +1,6 @@
 # Snack Studio Homebrew tap
 
-Homebrew casks and a formula for [Snack Studio](https://snackstud.io) software on macOS.
+Homebrew casks and a formula for Snack Studio software on macOS.
 
 ```bash
 brew tap snackstudio/tap
