@@ -1,10 +1,10 @@
 cask "pistachio" do
-  version "0.5.0"
-  sha256 "2291b56401e0e1002255b170818590a0059bffdac4f98596aaf30fad2fc1a381"
+  version "0.7.1"
+  sha256 "fb4338c00216e326b5a431ba7f5021cd9369009ee546cb5930192b249792b59a"
 
-  url "https://github.com/SnackStudio/pistachio/releases/download/v#{version}/Latchkey-#{version}.dmg"
+  url "https://github.com/SnackStudio/pistachio/releases/download/v#{version}/Pistachio-#{version}.dmg"
   name "Pistachio"
-  desc "Development credentials in iCloud Keychain, filled in when a command starts"
+  desc "Development secrets for you and your coding agents"
   homepage "https://secretsinashell.com/"
 
   livecheck do
@@ -14,14 +14,17 @@ cask "pistachio" do
 
   depends_on macos: :sequoia
 
-  app "Latchkey.app"
-  binary "#{appdir}/Latchkey.app/Contents/Helpers/latchkey"
-  binary "#{appdir}/Latchkey.app/Contents/Helpers/latchkey", target: "lk"
-  binary "#{appdir}/Latchkey.app/Contents/Helpers/latchkey", target: "pistachio"
+  app "Pistachio.app"
+  binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio"
+  binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "pst"
+  binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "pist"
+  binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "lk"
+  binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "latchkey"
 
   # Items stay in iCloud Keychain; remove them in the app first if you want them gone.
   zap trash: [
     "~/Library/Application Support/Latchkey",
+    "~/Library/Application Support/Pistachio",
     "~/Library/Preferences/io.snackstud.latchkey.plist",
   ]
 end

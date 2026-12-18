@@ -14,12 +14,13 @@ brew install snackstudio/tap/rind
 | --- | --- | --- |
 | `bento` | cask | [Bento](https://bento.snackstud.io): one library of skills, rules and tools for Claude Code, Codex and Antigravity, with the `bento` command. Requires macOS 15 or later. Pre-1.0 (0.1.0). |
 | `peel` | cask | [Peel](https://filesunwrapped.com): a free Mac unarchiver that opens ZIP, RAR, 7z and TAR archives like folders in Finder. Release 1.5.1, downloaded from [peel-releases](https://github.com/SnackStudio/peel-releases). |
-| `pistachio` | cask | [Pistachio](https://secretsinashell.com): development credentials in your Mac's iCloud Keychain, filled in when a command starts. Requires macOS 15 or later. Pre-1.0 (0.5.0). |
+| `pistachio` | cask | [Pistachio](https://secretsinashell.com): secrets for your Mac and your coding agents, kept in iCloud Keychain. Requires macOS 15 or later. Pre-1.0 (0.7.1). |
+| `pistachio-cli` | formula | Pistachio's command-line tool alone, for a Mac that has the app from the Mac App Store. |
 | `rind` | formula | Peel's archive engine: the `peel` command-line tool, `libpeel` and `peel.h`, for macOS (universal) and Linux (x86_64, aarch64). See [filesunwrapped.com/developers](https://filesunwrapped.com/developers). |
 
 `rind` and the `peel` cask both provide a `peel` command; install the one you need. Install Bento by its full name, `snackstudio/tap/bento`: Homebrew's own `bento` is a different program with a command of the same name.
 
-The Pistachio release assets and app bundle are still named Latchkey, so the cask downloads `Latchkey-<version>.dmg` from [SnackStudio/pistachio](https://github.com/SnackStudio/pistachio/releases). The cask also links its command-line tool as `pistachio`, `lk` and `latchkey`.
+The cask installs `Pistachio.app` from the [SnackStudio/pistachio](https://github.com/SnackStudio/pistachio/releases) releases and links its command-line tool as `pistachio` and `pst`, plus `pist`, `lk` and `latchkey` as older names. `brew upgrade` from 0.5.0 replaces `Latchkey.app` with `Pistachio.app`.
 
 ## Updating
 
