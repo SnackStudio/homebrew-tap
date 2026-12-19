@@ -10,7 +10,7 @@
 class Rind < Formula
   desc "Peel's archive engine: the peel command-line tool and libpeel"
   homepage "https://filesunwrapped.com/developers"
-  version "1.5.1"
+  version "1.5.2"
   license :cannot_represent
 
   # Release tags on the public releases repo are rind-v<version>; the app uses v<version>.
@@ -19,17 +19,17 @@ class Rind < Formula
   on_macos do
     # One universal (arm64 + x86_64) tarball.
     url "#{base}/rind-#{version}-universal-apple-darwin.tar.gz"
-    sha256 "a9ea000e7a0244c2feb507a45c893c9c52b631471990f46de2dff33d047d5383"
+    sha256 "eea01ec970270aaae527ee57b7fc444e666ce51f832dd22773f741cbdf2c78ab"
   end
 
   on_linux do
     on_intel do
       url "#{base}/rind-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "01a6013719fb74285b5225f697119a2608c189da4fa8572baea91a2f38d22a58"
+      sha256 "490855c917ec6d9460094c8ef073daf0b8791dccb7804ee3cb4015fa22257ae0"
     end
     on_arm do
       url "#{base}/rind-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5be021289b52743d70432f64cbb323b342b1f94accd73e5c94374e948685d5e9"
+      sha256 "c9afa719b14cbcb6023d5640e4b39737b260fa2b0d78c310a535cf0a481b57ff"
     end
   end
 
