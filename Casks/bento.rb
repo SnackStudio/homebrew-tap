@@ -1,6 +1,6 @@
 cask "bento" do
-  version "0.2.0"
-  sha256 "0d6369928d3b0f5f9b403d3c079b9f15eacfe60a969123523ece18694c2d9a01"
+  version "0.3.0"
+  sha256 "2f44ff8ca881a1227e839def5208bba5447a3c387969bb8cc2cf7c23ab545a46"
 
   url "https://github.com/SnackStudio/bento-releases/releases/download/v#{version}/Bento-#{version}.dmg"
   name "Bento"
