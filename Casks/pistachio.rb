@@ -1,6 +1,6 @@
 cask "pistachio" do
-  version "0.7.1"
-  sha256 "fb4338c00216e326b5a431ba7f5021cd9369009ee546cb5930192b249792b59a"
+  version "0.8.0"
+  sha256 "f855dda95127bdf9c9be2b63a478c9bcba52532cbc8a9df3c1f8961bb27e962a"
 
   url "https://github.com/SnackStudio/pistachio/releases/download/v#{version}/Pistachio-#{version}.dmg"
   name "Pistachio"

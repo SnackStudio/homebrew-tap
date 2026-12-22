@@ -14,7 +14,7 @@ brew install snackstudio/tap/rind
 | --- | --- | --- |
 | `bento` | cask | [Bento](https://bento.snackstud.io): one library of skills, rules and tools for Claude Code, Codex and Antigravity, with the `bento` command. Requires macOS 15 or later. Pre-1.0 (0.2.0). |
 | `peel` | cask | [Peel](https://filesunwrapped.com): a free Mac unarchiver that opens ZIP, RAR, 7z and TAR archives like folders in Finder. Release 1.5.2, downloaded from [peel-releases](https://github.com/SnackStudio/peel-releases). |
-| `pistachio` | cask | [Pistachio](https://secretsinashell.com): secrets for your Mac and your coding agents, kept in iCloud Keychain. Requires macOS 15 or later. Pre-1.0 (0.7.1). |
+| `pistachio` | cask | [Pistachio](https://secretsinashell.com): secrets for your Mac and your coding agents, kept in iCloud Keychain. Requires macOS 15 or later. Pre-1.0 (0.8.0). |
 | `pistachio-cli` | formula | Pistachio's command-line tool alone, for a Mac that has the app from the Mac App Store. |
 | `rind` | formula | Peel's archive engine: the `peel` command-line tool, `libpeel` and `peel.h`, for macOS (universal) and Linux (x86_64, aarch64). See [filesunwrapped.com/developers](https://filesunwrapped.com/developers). |
 

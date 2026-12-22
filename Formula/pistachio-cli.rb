@@ -1,8 +1,8 @@
 class PistachioCli < Formula
   desc "Run commands with secrets from the Pistachio app and your keychain"
   homepage "https://secretsinashell.com/"
-  url "https://github.com/SnackStudio/pistachio/releases/download/v0.7.1/pistachio-cli-0.7.1.zip"
-  sha256 "077a194fd5804ff50bf7c34f126b30669dd66503d73813f497293361b645e66a"
+  url "https://github.com/SnackStudio/pistachio/releases/download/v0.8.0/pistachio-cli-0.8.0.zip"
+  sha256 "7a6f2f1af55fe8ce3fc728710065628a427ae152e0fbe4323e0834245cf01841"
 
   depends_on :macos
 
