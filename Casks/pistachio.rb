@@ -1,6 +1,6 @@
 cask "pistachio" do
-  version "0.8.0"
-  sha256 "f855dda95127bdf9c9be2b63a478c9bcba52532cbc8a9df3c1f8961bb27e962a"
+  version "0.9.0"
+  sha256 "6e8c6c4a8730acb5db5de4852bdcdb0ffb24b08a6926c21051d092bf69abdbc0"
 
   url "https://github.com/SnackStudio/pistachio/releases/download/v#{version}/Pistachio-#{version}.dmg"
   name "Pistachio"
@@ -20,6 +20,9 @@ cask "pistachio" do
   binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "pist"
   binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "lk"
   binary "#{appdir}/Pistachio.app/Contents/Helpers/pistachio", target: "latchkey"
+
+  # Quit the app before an upgrade or uninstall removes it, so a copy never keeps running from a deleted bundle.
+  uninstall quit: "io.snackstud.latchkey"
 
   # Items stay in iCloud Keychain; remove them in the app first if you want them gone.
   zap trash: [
